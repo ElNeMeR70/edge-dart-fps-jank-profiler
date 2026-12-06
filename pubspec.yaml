@@ -1,0 +1,8 @@
+name: edge_dart_fps_jank_profiler
+description: Frame-time millisecond budget & 60/120Hz jank-spike ratio calculator for Flutter.
+version: 1.0.0
+homepage: https://tools.elnemer-ai.com/dev/
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dev_dependencies:
+  test: ^1.24.0
